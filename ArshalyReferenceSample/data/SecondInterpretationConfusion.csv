@@ -1,0 +1,7 @@
+firstInterpretation,Cropland,Grassland,Woody vegetation,Water,Built-up,total
+Cropland,314,32,2,1,5,354
+Grassland,44,299,9,1,8,361
+Woody vegetation,1,7,25,1,0,34
+Water,1,0,1,15,0,17
+Built-up,0,6,1,0,27,34
+total,360,344,38,18,40,800

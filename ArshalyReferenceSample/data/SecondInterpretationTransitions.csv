@@ -1,0 +1,5 @@
+interval,transition,firstInterpretationKm2,secondInterpretationKm2,secondInterpretation95pctIntervalKm2
+1998-2025,cropland to grassland,437,592,246-1072
+1998-2025,grassland to cropland,663,534,223-938
+2018-2025,cropland to grassland,376,545,380-779
+2018-2025,grassland to cropland,556,528,438-627
