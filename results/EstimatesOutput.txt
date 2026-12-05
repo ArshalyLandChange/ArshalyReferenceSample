@@ -1,0 +1,92 @@
+District area represented by the sample: 5845.6 km2; locations: 1500
+
+1. Class areas, km2 (share of the district, %; 95% bootstrap interval, km2)
+   1998  Cropland             2413  (41.3%;   2259 to  2565)
+   1998  Grassland            3060  (52.3%;   2903 to  3217)
+   1998  Woody vegetation      161  ( 2.8%;    128 to   200)
+   1998  Water                 157  ( 2.7%;    129 to   191)
+   1998  Built-up               55  ( 0.9%;     43 to    72)
+   2008  Cropland             2240  (38.3%;   2084 to  2401)
+   2008  Grassland            3262  (55.8%;   3096 to  3422)
+   2008  Woody vegetation      142  ( 2.4%;    121 to   167)
+   2008  Water                 137  ( 2.3%;    119 to   162)
+   2008  Built-up               65  ( 1.1%;     59 to    71)
+   2018  Cropland             2354  (40.3%;   2230 to  2477)
+   2018  Grassland            3080  (52.7%;   2954 to  3200)
+   2018  Woody vegetation      184  ( 3.1%;    157 to   215)
+   2018  Water                 156  ( 2.7%;    134 to   181)
+   2018  Built-up               73  ( 1.3%;     69 to    77)
+   2025  Cropland             2517  (43.1%;   2405 to  2630)
+   2025  Grassland            2865  (49.0%;   2751 to  2978)
+   2025  Woody vegetation      191  ( 3.3%;    165 to   223)
+   2025  Water                 189  ( 3.2%;    160 to   225)
+   2025  Built-up               83  ( 1.4%;     73 to    99)
+
+2. Net change of class area, km2 (percentage points of the district; 95% interval, percentage points)
+   1998-2008  Cropland             -173  ( -3.0;   -6.1 to  +0.1)
+   1998-2008  Grassland            +202  ( +3.5;   +0.3 to  +6.6)
+   1998-2008  Woody vegetation      -19  ( -0.3;   -1.1 to  +0.4)
+   1998-2008  Water                 -20  ( -0.3;   -1.0 to  +0.3)
+   1998-2008  Built-up              +10  ( +0.2;   -0.1 to  +0.4)
+   2008-2018  Cropland             +113  ( +1.9;   -1.1 to  +5.1)
+   2008-2018  Grassland            -182  ( -3.1;   -6.3 to  -0.1)
+   2008-2018  Woody vegetation      +42  ( +0.7;   +0.1 to  +1.3)
+   2008-2018  Water                 +19  ( +0.3;   -0.2 to  +0.9)
+   2008-2018  Built-up               +8  ( +0.1;   +0.0 to  +0.3)
+   2018-2025  Cropland             +164  ( +2.8;   +0.2 to  +5.4)
+   2018-2025  Grassland            -214  ( -3.7;   -6.4 to  -1.0)
+   2018-2025  Woody vegetation       +7  ( +0.1;   -0.6 to  +0.8)
+   2018-2025  Water                 +34  ( +0.6;   -0.1 to  +1.3)
+   2018-2025  Built-up              +10  ( +0.2;   -0.0 to  +0.5)
+   1998-2025  Cropland             +104  ( +1.8;   -1.3 to  +4.9)
+   1998-2025  Grassland            -194  ( -3.3;   -6.5 to  -0.2)
+   1998-2025  Woody vegetation      +30  ( +0.5;   -0.3 to  +1.3)
+   1998-2025  Water                 +32  ( +0.6;   -0.2 to  +1.4)
+   1998-2025  Built-up              +28  ( +0.5;   +0.1 to  +0.8)
+
+3. Share of the district that changed class, % per year
+   1998-2008  2.46
+   2008-2018  2.52
+   2018-2025  2.65
+
+4. Transition matrices, km2 (rows: earlier date; columns: later date)
+   1998-2008
+                       Cropland Grassland Woody veg     Water  Built-up
+   Cropland                1693       702         3         8         6
+   Grassland                509      2478        38        21        14
+   Woody vegetation          21        36        95         6         3
+   Water                     15        35         4       102         2
+   Built-up                   2        11         0         1        40
+   2008-2018
+                       Cropland Grassland Woody veg     Water  Built-up
+   Cropland                1644       565        11        16         4
+   Grassland                708      2460        54        26        15
+   Woody vegetation           0        23       111         6         1
+   Water                      0        26         5       106         0
+   Built-up                   2         5         3         2        54
+   2018-2025
+                       Cropland Grassland Woody veg     Water  Built-up
+   Cropland                1985       344         2        22         2
+   Grassland                517      2459        52        38        13
+   Woody vegetation           0        42       132         7         2
+   Water                     14        15         5       120         2
+   Built-up                   1         5         0         2        64
+   1998-2025
+                       Cropland Grassland Woody veg     Water  Built-up
+   Cropland                1818       553        11        26         7
+   Grassland                651      2255        78        45        30
+   Woody vegetation          20        34        94        11         2
+   Water                     27        15         8       106         1
+   Built-up                   1         9         0         2        42
+
+5. Exchange between cropland and grassland, km2 (95% bootstrap interval)
+   1998-2008  Cropland to Grassland     702  ( 573 to  828)
+   1998-2008  Grassland to Cropland      509  ( 401 to  622)
+   2008-2018  Cropland to Grassland     565  ( 452 to  680)
+   2008-2018  Grassland to Cropland      708  ( 586 to  830)
+   2018-2025  Cropland to Grassland     344  ( 253 to  439)
+   2018-2025  Grassland to Cropland      517  ( 408 to  628)
+   1998-2025  Cropland to Grassland     553  ( 439 to  664)
+   1998-2025  Grassland to Cropland      651  ( 534 to  769)
+
+6. Overall accuracy of the 2025 map against the reference labels: 89.4% (87.4 to 91.3)
