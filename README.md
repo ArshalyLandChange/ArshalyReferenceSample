@@ -14,8 +14,6 @@ Version 1.1, December 2026.
 | data/SecondInterpretationConfusion.csv | Cross-tabulation of the two interpretations, all dates pooled (800 decisions) |
 | data/SecondInterpretationTransitions.csv | Cropland-grassland transitions estimated from both interpretations on the same 200 locations |
 | maps/ArshalyLandCover1998.tif, 2008, 2018, 2025 | Classified land cover maps of the district for the four dates (GeoTIFF) |
-| scripts/EstimateAreasAndTransitions.py | Script that computes class areas, net changes, transition matrices and bootstrap intervals from the reference sample |
-| results/EstimatesOutput.txt | Output of the script as obtained by the authors |
 
 All files are comma-separated text in UTF-8. Coordinates are geographic (WGS 84, decimal degrees).
 
@@ -48,19 +46,12 @@ The four GeoTIFF files in the maps folder are the land cover maps of the article
 
 Each location was assigned to one of the five classes by visual interpretation of the same Landsat imagery that was used for classification, separately for each date and using only the imagery of that date. The interpreter did not see the map classes. Cropland, including cultivated fallow, was distinguished from grassland by three criteria assessed jointly: the structure of the parcel (a distinct field outline with uniform treatment), the state of the surface (signs of tillage and bare soil associated with field operations) and the change during the season (changes consistent with tillage, crop growth and harvest). Abandoned land without signs of cultivation was assigned to Grassland.
 
-## How to reproduce the estimates of the article
-
-Run the script from the repository root (Python 3.9 or later with numpy and pandas):
-
-    python scripts/EstimateAreasAndTransitions.py
-
-The script prints and saves to results/EstimatesOutput.txt:
+## Estimators used in the article
 
 - Area of a class at a date: sum of areaWeightHa over the locations with that reference label at that date. For cropland this gives 2413, 2240, 2354 and 2517 km2 in 1998, 2008, 2018 and 2025 (100 ha = 1 km2).
-- Net change of each class between dates and the share of the district that changed class per year.
 - Area of a transition between two dates: sum of areaWeightHa over the locations with the corresponding pair of labels. For 1998-2025 this gives 553 km2 of cropland-to-grassland change and 651 km2 of grassland-to-cropland change.
-- Confidence intervals: bootstrap with 5000 replicates; locations are resampled with replacement within strata, and the four labels of a location are kept together. The 2.5th and 97.5th percentiles are reported. Because the bootstrap is random, interval limits can differ from those in the article in the last digit.
-- Overall accuracy of the 2025 map (the stratum of a location is its class on the 2025 map).
+- Confidence intervals: bootstrap with 5000 replicates; locations are resampled with replacement within strata, and the four labels of a location are kept together; the 2.5th and 97.5th percentiles are reported.
+- Accuracy: overall, user's and producer's accuracy from the area-weighted confusion matrix of each date (the stratum of a location is its class on the 2025 map).
 
 ## Second interpretation
 
@@ -72,7 +63,7 @@ Landsat Collection 2 Level-2 imagery is available from the United States Geologi
 
 ## Code and training data
 
-The classification code and the training sample are available from the corresponding author upon reasonable request.
+The classification and estimation scripts and the training sample are available from the corresponding author upon reasonable request.
 
 ## Licence and citation
 
