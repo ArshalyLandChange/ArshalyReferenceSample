@@ -1,6 +1,0 @@
-date,locations,matchingLabels,agreementPercent,cohensKappa,kappaCroplandVsOther
-1998,200,165,82.5,0.70,0.69
-2008,200,161,80.5,0.67,0.69
-2018,200,173,86.5,0.78,0.83
-2025,200,181,90.5,0.84,0.91
-all,800,680,85.0,0.75,
